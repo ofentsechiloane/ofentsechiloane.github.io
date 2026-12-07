@@ -1,0 +1,7 @@
+<article class="card">
+  <time>{{ post.date | date: "%b %-d, %Y" }}</time> <span class="cat">{{ post.category }}</span>
+  <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+  <p>{{ post.summary }}</p>
+  <div class="tags">{% for t in post.tags %}<span>{{ t }}</span>{% endfor %}</div>
+  <div class="links">{% if post.live %}<a href="{{ post.live }}">Live</a>{% endif %}{% if post.repo %}<a href="{{ post.repo }}">Repo</a>{% endif %}<a href="{{ post.url | relative_url }}">Read more →</a></div>
+</article>
