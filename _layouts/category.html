@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<h1>{{ page.cat }}</h1>
+{% include filters.html %}
+{% assign posts = site.posts | where: "category", page.cat %}
+<div class="grid">{% for post in posts %}{% include card.html %}{% endfor %}</div>
