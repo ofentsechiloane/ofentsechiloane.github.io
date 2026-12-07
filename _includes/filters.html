@@ -1,0 +1,5 @@
+<div class="filters">
+  <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="on"{% endif %}>All {{ site.posts.size }}</a>
+  {% for c in site.data.categories %}{% assign n = site.posts | where: "category", c.name | size %}
+  <a href="{{ '/' | append: c.slug | append: '/' | relative_url }}" {% if page.cat == c.name %}class="on"{% endif %}>{{ c.name }} {{ n }}</a>{% endfor %}
+</div>
