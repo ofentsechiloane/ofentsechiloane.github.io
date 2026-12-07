@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<section class="hero"><h1>Hi, I'm Ofentse 👋</h1>
+<p>Software engineering student at WeThinkCode_. This is where I document the projects I build: the problem, the design and what I learned.</p></section>
+{% include filters.html %}
+<h2>Latest</h2>
+<div class="grid">{% for post in site.posts limit:3 %}{% include card.html %}{% endfor %}</div>
+<h2>All projects</h2>
+{% assign years = site.posts | group_by_exp: "p", "p.date | date: '%Y'" %}
+{% for y in years %}<h3 class="year">{{ y.name }} <small>{{ y.items.size }}</small></h3>
+<ul class="list">{% for post in y.items %}<li><time>{{ post.date | date: "%b %-d" }}</time> <a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="cat">{{ post.category }}</span></li>{% endfor %}</ul>{% endfor %}
