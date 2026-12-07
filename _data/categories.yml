@@ -1,0 +1,4 @@
+- {name: "Backend & Cloud", slug: backend}
+- {name: "Java & Systems", slug: java}
+- {name: "Data Engineering", slug: data-engineering}
+- {name: "AI", slug: ai}

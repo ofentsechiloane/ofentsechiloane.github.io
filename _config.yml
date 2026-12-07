@@ -1,0 +1,12 @@
+title: Ofentse Chiloane
+description: Software engineering student documenting the projects I build, how they work and what I learn.
+url: "https://ofentsechiloane.github.io"
+baseurl: ""   # set to "/projects" if this lives in a repo named "projects"
+author: Ofentse Chiloane
+permalink: /:title/
+markdown: kramdown
+plugins: [jekyll-feed, jekyll-seo-tag]
+github_url: https://github.com/ofentsechiloane
+linkedin_url: https://www.linkedin.com/in/ofentse-chiloane
+email: ofentse.chiloane05@gmail.com
+exclude: [README.md]
